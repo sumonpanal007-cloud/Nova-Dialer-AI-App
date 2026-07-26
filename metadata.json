@@ -1,0 +1,6 @@
+{
+  "name": "Nova Dialer AI",
+  "description": "Next-Generation AI Dialer App with T9 search, smart contacts, AI summaries, spam protection, call logs, call screen, privacy lock & analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
